@@ -1,0 +1,3 @@
+PermitRootLogin no
+AllowGroups rhel-admins
+PasswordAuthentication yes

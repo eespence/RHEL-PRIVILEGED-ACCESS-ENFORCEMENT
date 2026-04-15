@@ -1,0 +1,5 @@
+-w /etc/passwd -p wa -k identity_changes
+-w /etc/shadow -p wa -k identity_changes
+-w /etc/sudoers -p wa -k privilege_changes
+-w /var/log/secure -p wa -k auth_logs
+-a always,exit -F arch=b64 -S execve -k command_execution
