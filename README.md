@@ -1,9 +1,32 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/eespence/HYBRID-IDENTITY-ACCESS-MGMT/main/branding/FM-Horizontal-Cropped.png" width="650">
+</p>
+
+<h1 align="center">Linux Privileged Access Enforcement Lab</h1>
+
+<p align="center">
+  <strong>Enterprise Linux Identity Security | IAMPAM.LAB</strong>
+</p>
+
+<p align="center">
+  <em>Fairmont Manufacturing — Precision. Security. Mission Success.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Red_Hat_Enterprise_Linux-9-red?style=flat&logo=redhat&logoColor=white">
+  <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=flat&logo=microsoft&logoColor=white">
+  <img src="https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white">
+  <img src="https://img.shields.io/badge/Zero_Trust-Enforced-blue?style=flat">
+</p>
+
+---
+
+Linux identity enforcement lab demonstrating Active Directory integration, SSSD and Kerberos authentication, SSH access controls, sudo governance, auditd monitoring, Splunk visibility, and Zero Trust-aligned privileged access enforcement across Red Hat Enterprise Linux systems.
+
+---
+
 ← [Back to IAMPAM.LAB Ecosystem](https://github.com/eespence/HYBRID-IDENTITY-ACCESS-MGMT)
 
-![Red Hat](https://img.shields.io/badge/Red_Hat_Enterprise_Linux-9-red?style=flat\&logo=redhat\&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat\&logo=microsoft\&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat\&logo=splunk\&logoColor=white)
-![Zero Trust](https://img.shields.io/badge/Zero_Trust-Enforced-blue?style=flat)
 
 ---
 
